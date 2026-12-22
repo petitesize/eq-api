@@ -2,7 +2,7 @@ from fastapi import FastAPI
 app = FastAPI()
 
 @app.get("/healthz")
-def health(): return {"status": "ok"}
+def health(): return {"status": "okk"}
 
 @app.get("/equipment")
 def list_eq(name: str | None = None):
